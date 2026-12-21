@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>VARNETH INTERACTIVE</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <a class="brand" href="#home">VARNETH<small>INTERACTIVE</small></a>
+            <nav>
+                <a href="#games" data-ru="Игры" data-en="Games">Игры</a
+                ><a href="#news" data-ru="Новости" data-en="News">Новости</a
+                ><a href="#about" data-ru="Студия" data-en="Studio">Студия</a
+                ><a href="#career" data-ru="Карьера" data-en="Careers">Карьера</a
+                ><a href="#contact" data-ru="Контакты" data-en="Contact">Контакты</a>
+            </nav>
+            <button id="lang">ENG</button>
+        </header>
+        <main>
+            <section class="hero" id="home">
+                <div class="orb"></div>
+                <div class="hero-copy">
+                    <span class="eyebrow">VARNETH / INTERACTIVE</span>
+                    <h1 data-ru="За пределами известного." data-en="Beyond the known.">За пределами известного.</h1>
+                    <p
+                        data-ru="Создаём игровые миры, в которых история встречается с воображением."
+                        data-en="Creating worlds where history meets imagination."
+                    >
+                        Создаём игровые миры, в которых история встречается с воображением.
+                    </p>
+                    <a class="cta" href="#games" data-ru="Наши проекты ↗" data-en="Our projects ↗">Наши проекты ↗</a>
+                </div>
+                <span class="index">01 / 04 — VARNETH</span>
+            </section>
+            <section id="games">
+                <span class="eyebrow">01 / PORTFOLIO</span>
+                <h2 data-ru="Наши игры" data-en="Our games">Наши игры</h2>
+                <div class="grid" id="cards"></div>
+            </section>
+            <section id="news">
+                <span class="eyebrow">02 / JOURNAL</span>
+                <h2 data-ru="Новости и DevBlog" data-en="News & DevBlog">Новости и DevBlog</h2>
+                <p
+                    data-ru="Публикации и дневники разработки появятся здесь."
+                    data-en="Announcements and development diaries will appear here."
+                >
+                    Публикации и дневники разработки появятся здесь.
+                </p>
+            </section>
+            <section id="about">
+                <span class="eyebrow">03 / STUDIO</span>
+                <h2 data-ru="Миры без границ" data-en="Worlds without boundaries">Миры без границ</h2>
+                <p
+                    data-ru="VARNETH INTERACTIVE — игровая студия. Наше направление — создание атмосферных игровых миров и исследование новых возможностей интерактивного повествования."
+                    data-en="VARNETH INTERACTIVE is a game studio focused on atmospheric worlds and the possibilities of interactive storytelling."
+                >
+                    VARNETH INTERACTIVE — игровая студия. Наше направление — создание атмосферных игровых миров и
+                    исследование новых возможностей интерактивного повествования.
+                </p>
+            </section>
+            <section id="career">
+                <h2 data-ru="Карьера" data-en="Careers">Карьера</h2>
+                <p
+                    data-ru="Информация о вакансиях пока не опубликована."
+                    data-en="No vacancies have been published yet."
+                >
+                    Информация о вакансиях пока не опубликована.
+                </p>
+            </section>
+            <section id="contact">
+                <h2 data-ru="Контакты и пресс-кит" data-en="Contact & press kit">Контакты и пресс-кит</h2>
+                <p
+                    data-ru="Контактные данные и материалы для прессы будут добавлены позже."
+                    data-en="Contact details and press materials will be added later."
+                >
+                    Контактные данные и материалы для прессы будут добавлены позже.
+                </p>
+            </section>
+        </main>
+        <footer>© 2026 VARNETH INTERACTIVE <a href="#home">↑</a></footer>
+        <dialog id="detail">
+            <button id="close" aria-label="Close">×</button><span class="eyebrow" id="number"></span>
+            <h2 id="gameTitle"></h2>
+            <p id="gameText"></p>
+        </dialog>
+        <script src="app.js"></script>
+    </body>
+</html>
